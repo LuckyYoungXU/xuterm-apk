@@ -34,6 +34,7 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 - One-tap or pull-to-refresh to fetch the latest metrics
 - Slide gesture to terminate high-load processes directly from the dashboard
 - Enter straight from the host list, no terminal commands needed
+- software update management — upgradable packages at a glance.
 
 ### Server Monitoring
 - Real-time server resource status monitoring
@@ -45,6 +46,13 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 - One-tap fleet health inspection: OOM events, failed services, disk & inode usage, memory / swap, load average, exposed ports & SSH password auth, pending reboots, certificate expiry, recent error logs — per-host health cards with ✅ / ⚠️ / 🔴 verdicts
 - Result cards with one-tap copy / rerun / connect actions, status filter chips, and result export
 - Safety guards: exit confirmation while tasks are running, automatic retry on connection failure, per-item timeout protection
+
+### Multi-Host Fleet Overview (New in v1.0.30)
+- See every server's health on one screen, with same-machine multi-account entries merged automatically
+- New overview entry on the hosts screen with a live status badge (🔴 / ⚠️ / ✅ / green) counting problem machines
+- Opens instantly from cached snapshots, then incremental refresh — only stale or failed hosts re-collect
+- Health cards with status color edge, key metrics (disk, memory, load, uptime) and last-checked time; failed cards with one-tap retry
+- Filter chips (all / critical / warning / healthy / failed) with severity-first sorting; tap a card for the full offline health report
 
 ### Configuration Sync & Backup
 - QR-code cross-device configuration synchronization
@@ -90,6 +98,8 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 | Visual ops dashboard (CPU / memory / disk / swap rings, disks, services, processes, Docker, Firewall, crontab, rsync) | ✅ | ❌ | ⚠️ Subscription |
 | Batch command broadcast to multiple hosts | ✅ | ⚠️ Paid | ❌ |
 | One-tap multi-host health inspection with per-host report | ✅ | ❌ | ❌ |
+| Multi-host fleet overview (all server health on one screen, multi-account dedupe) | ✅ | ❌ | ❌ |
+| Software update management (categorized upgradable packages, ignore list, copy update command) | ✅ | ❌ | ❌ |
 | Built-in DevOps toolkit (keygen, password, WHOIS, DNS, SSL check, encode/decode, CIDR, 15+ tools) | ✅ | ❌ | ❌ |
 | Encrypted config import/export with custom password | ✅ | ❌ | ⚠️ Subscription |
 | All sensitive data stored locally & encrypted | ✅ | Partial | Partial |
@@ -105,10 +115,12 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 - Appteka: https://appteka.store/user/566539
 
 ### File SHA256 Checksum
-> v1.0.29: 137112021092CEB4C70363163617FE8F6338698ED241898BA807660B25F27F89
+> v1.0.30: 598ADE68317EB57C59AED9AF0E27134AF88CC9CD0040F4687B330FD21C22F8A7
 
 <details>
 <summary>Checksums for older versions</summary>
+
+> v1.0.29: 137112021092CEB4C70363163617FE8F6338698ED241898BA807660B25F27F89
 
 > v1.0.28: 218B9A01E3D8AEAE0A87D48603E76CF020CB4D58EAE3418DD645B14FF22E43F7
 
@@ -129,10 +141,12 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 </details>
 
 ### File SHA1 Checksum
-> v1.0.29: EAF997F1E423AC2B3B1ECAC69042EB3C47639373
+> v1.0.30: 83EF07C653BF211342CEBFAAB7FD7E4C26C3D778
 
 <details>
 <summary>Checksums for older versions</summary>
+
+> v1.0.29: EAF997F1E423AC2B3B1ECAC69042EB3C47639373
 
 > v1.0.28: 51BC709FF000C7365EDC1B2D1B8982A594460906
 
@@ -211,6 +225,7 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 - 一键或下拉刷新，随时获取最新指标
 - 仪表盘中滑动手势直接终止高负载进程
 - 主机列表一键进入，无需记忆任何终端命令
+- 软件更新管理，可升级包一目了然
 
 ### 服务器状态监控
 - 实时查看服务器资源负载状态
@@ -222,6 +237,13 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 - 一键主机健康巡检：OOM 事件、异常服务、磁盘与 inode、内存/Swap、负载、公网端口与 SSH 密码认证、待重启、证书到期、近期错误日志，逐主机生成 ✅/⚠️/🔴 三色健康卡片
 - 结果卡片一键复制 / 重跑 / 连接，健康度筛选标签，支持导出结果
 - 安全防护：执行中退出需确认、连接失败自动重试、逐项超时保护
+
+### 多主机总览（v1.0.30 新增）
+- 一屏纵览全部服务器健康状态，同机多账号条目自动聚合去重
+- 主机列表新增总览入口，入口按钮带实时状态角标（🔴 异常 / ⚠️ 警告 / ✅ 绿点 / 健康）
+- 基于缓存快照秒开，随后增量刷新——仅对过期或失败的主机重新采集
+- 健康卡片：状态色左缘条 + 关键指标（磁盘、内存、负载、运行时长）+ 采集时间，失败卡片一键重试
+- 状态筛选（全部 / 异常 / 警告 / 健康 / 失败）、按严重度排序，点卡片下钻完整离线体检报告
 
 ### 配置迁移与备份
 - 扫码跨设备同步主机配置
@@ -267,6 +289,8 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 | 可视化运维仪表盘（CPU/内存/磁盘/Swap环形图、磁盘、服务、进程、Docker、防火墙、定时任务与rsync） | ✅ | ❌ | ⚠️ 需要订阅 |
 | 多主机批量命令下发 | ✅ | ⚠️ 需要付费 | ❌ |
 | 一键多主机健康巡检报告 | ✅ | ❌ | ❌ |
+| 多主机总览（健康状态一屏纵览、同机多账号聚合） | ✅ | ❌ | ❌ |
+| 软件更新管理（可升级包分类检查、忽略清单、更新命令复制） | ✅ | ❌ | ❌ |
 | 内置运维工具箱（密钥/密码生成、WHOIS、DNS、SSL检测、编解码、网段计算等15+工具） | ✅ | ❌ | ❌ |
 | 带自定义密码的加密配置导入导出 | ✅ | ❌ | ⚠️ 需要订阅 |
 | 全部敏感数据本地加密保存 | ✅ | 部分支持 | 部分支持 |
@@ -282,10 +306,12 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 - Appteka：https://appteka.store/user/566539
 
 ### 安装包 SHA256 校验
-> v1.0.29: 137112021092CEB4C70363163617FE8F6338698ED241898BA807660B25F27F89
+> v1.0.30: 598ADE68317EB57C59AED9AF0E27134AF88CC9CD0040F4687B330FD21C22F8A7
 
 <details>
 <summary>历史版本校验值，点击展开</summary>
+
+> v1.0.29: 137112021092CEB4C70363163617FE8F6338698ED241898BA807660B25F27F89
 
 > v1.0.28: 218B9A01E3D8AEAE0A87D48603E76CF020CB4D58EAE3418DD645B14FF22E43F7
 
@@ -306,10 +332,12 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 </details>
 
 ### 安装包 SHA1 校验
-> v1.0.29: EAF997F1E423AC2B3B1ECAC69042EB3C47639373
+> v1.0.30: 83EF07C653BF211342CEBFAAB7FD7E4C26C3D778
 
 <details>
 <summary>历史版本校验值，点击展开</summary>
+
+> v1.0.29: EAF997F1E423AC2B3B1ECAC69042EB3C47639373
 
 > v1.0.28: 51BC709FF000C7365EDC1B2D1B8982A594460906
 
