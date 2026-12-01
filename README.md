@@ -65,6 +65,7 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 - Optimized for mobile phones and horizontal tablet mode
 
 ### Handy Dev‑Ops Toolkit
+- TLDR offline cheatsheet and File Hash tools
 - SSH key generator: Generate RSA / Ed25519 key pairs
 - Secure random password generator: Generate high‑strength random passwords
 - WHOIS domain lookup: Query public domain registration info
@@ -115,10 +116,12 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 - Appteka: https://appteka.store/user/566539
 
 ### File SHA256 Checksum
-> v1.0.30: 598ADE68317EB57C59AED9AF0E27134AF88CC9CD0040F4687B330FD21C22F8A7
+> v1.0.32: E4A68CF6307BB89AF157A365C18E70A2188F3676D9D5C32DDE3BE0531127C27A
 
 <details>
 <summary>Checksums for older versions</summary>
+
+> v1.0.30: 598ADE68317EB57C59AED9AF0E27134AF88CC9CD0040F4687B330FD21C22F8A7
 
 > v1.0.29: 137112021092CEB4C70363163617FE8F6338698ED241898BA807660B25F27F89
 
@@ -141,10 +144,12 @@ Free, privacy-first SSH & Mosh terminal for Android, built for DevOps and system
 </details>
 
 ### File SHA1 Checksum
-> v1.0.30: 83EF07C653BF211342CEBFAAB7FD7E4C26C3D778
+> v1.0.32: 199841E0A1ADA394DDC82FEB2208256E98F86407
 
 <details>
 <summary>Checksums for older versions</summary>
+
+> v1.0.30: 83EF07C653BF211342CEBFAAB7FD7E4C26C3D778
 
 > v1.0.29: EAF997F1E423AC2B3B1ECAC69042EB3C47639373
 
@@ -256,6 +261,7 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 - 同时适配手机竖屏、平板横屏场景
 
 ### 实用工具箱
+- TLDR 离线命令速查与文件哈希校验工具
 - SSH 密钥生成器：生成 RSA、Ed25519 密钥对
 - 安全随机密码生成器：生成高强度随机密码
 - WHOIS 域名查询：查询域名公开注册信息
@@ -306,10 +312,12 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 - Appteka：https://appteka.store/user/566539
 
 ### 安装包 SHA256 校验
-> v1.0.30: 598ADE68317EB57C59AED9AF0E27134AF88CC9CD0040F4687B330FD21C22F8A7
+> v1.0.32: E4A68CF6307BB89AF157A365C18E70A2188F3676D9D5C32DDE3BE0531127C27A
 
 <details>
 <summary>历史版本校验值，点击展开</summary>
+
+> v1.0.30: 598ADE68317EB57C59AED9AF0E27134AF88CC9CD0040F4687B330FD21C22F8A7
 
 > v1.0.29: 137112021092CEB4C70363163617FE8F6338698ED241898BA807660B25F27F89
 
@@ -332,10 +340,12 @@ XuTerm 是面向 Android 的隐私优先 SSH & Mosh 终端，专为运维工程�
 </details>
 
 ### 安装包 SHA1 校验
-> v1.0.30: 83EF07C653BF211342CEBFAAB7FD7E4C26C3D778
+> v1.0.32: 199841E0A1ADA394DDC82FEB2208256E98F86407
 
 <details>
 <summary>历史版本校验值，点击展开</summary>
+
+> v1.0.30: 83EF07C653BF211342CEBFAAB7FD7E4C26C3D778
 
 > v1.0.29: EAF997F1E423AC2B3B1ECAC69042EB3C47639373
 
